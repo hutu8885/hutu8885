@@ -1,16 +1,16 @@
-## Hi there 👋
+# 你好，我是 Tutu 👋
 
-<!--
-**hutu8885/hutu8885** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+刚来到 GitHub，正在探索好用的开源工具。
 
-Here are some ideas to get you started:
+## 我感兴趣的
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎵 开源音乐播放器
+- 🛠️ 能让日常更省事的小工具
+- 🌱 一步步学习 GitHub 和开源项目
+
+## 正在进行
+
+- 挑选适合 iPhone 使用的开源听歌方案
+- 准备我的第一个 GitHub 仓库
+
+> 和我的个人智能体「美丽」一起慢慢把这里建起来。
